@@ -1,0 +1,55 @@
+<?xml version="1.0"?>
+<Container version="2">
+  <Name>plant-stake-labeler</Name>
+  <Repository>helfrichmichael/plant-stake-labeler</Repository>
+  <Registry>https://hub.docker.com/r/helfrichmichael/plant-stake-labeler</Registry>
+  <Network>bridge</Network>
+  <MyIP/>
+  <Shell>sh</Shell>
+  <Privileged>false</Privileged>
+  <Support>https://github.com/helfrichmichael/plant-stake-labeler/issues</Support>
+  <Project>https://github.com/helfrichmichael/plant-stake-labeler</Project>
+  <Overview>Plant Stake Labeler is a fast, web-based greenhouse inventory labeling application for Label LIVE. Easily search Google Sheet plant inventory and print thermal plant stake labels with dynamic variable mappings, live label preview, and persistent print history logging.&#xD;
+&#xD;
+This template has the minimum variables defined, but you can find additional details on the template at the URLs listed below.&#xD;
+&#xD;
+https://github.com/helfrichmichael/plant-stake-labeler&#xD;
+https://hub.docker.com/r/helfrichmichael/plant-stake-labeler</Overview>
+  <Category>Productivity: Tools: Other:</Category>
+  <WebUI>http://[IP]:[PORT:4200]</WebUI>
+  <TemplateURL/>
+  <Icon>https://raw.githubusercontent.com/helfrichmichael/plant-stake-labeler/main/src/assets/logo.png</Icon>
+  <ExtraParams/>
+  <PostArgs/>
+  <CPUset/>
+  <DateInstalled/>
+  <DonateText/>
+  <DonateLink/>
+  <Description>Plant Stake Labeler is a fast, web-based greenhouse inventory labeling application for Label LIVE. Easily search Google Sheet plant inventory and print thermal plant stake labels with dynamic variable mappings, live label preview, and persistent print history logging.&#xD;
+&#xD;
+This template has the minimum variables defined, but you can find additional details on the template at the URLs listed below.&#xD;
+&#xD;
+https://github.com/helfrichmichael/plant-stake-labeler&#xD;
+https://hub.docker.com/r/helfrichmichael/plant-stake-labeler</Description>
+  <Networking>
+    <Mode>bridge</Mode>
+    <Publish>
+      <Port>
+        <HostPort>4200</HostPort>
+        <ContainerPort>4200</ContainerPort>
+        <Protocol>tcp</Protocol>
+      </Port>
+    </Publish>
+  </Networking>
+  <Data>
+    <Volume>
+      <HostDir>/mnt/user/appdata/plant-stake-labeler</HostDir>
+      <ContainerDir>/app/data</ContainerDir>
+      <Mode>rw</Mode>
+    </Volume>
+  </Data>
+  <Environment/>
+  <Labels/>
+  <Config Name="WebUI Port" Target="4200" Default="4200" Mode="tcp" Description="Web interface port for Plant Stake Labeler" Type="Port" Display="always" Required="true" Mask="false">4200</Config>
+  <Config Name="App Data Storage" Target="/app/data" Default="/mnt/user/appdata/plant-stake-labeler" Mode="rw" Description="Persistent container path for config.json and print_history.json" Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/plant-stake-labeler</Config>
+</Container>
