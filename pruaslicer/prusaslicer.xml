@@ -18,7 +18,7 @@ https://hub.docker.com/r/mikeah/prusaslicer-novnc</Overview>
   <Category>HomeAutomation: Productivity:</Category>
   <WebUI>http://[IP]:[PORT:8080]</WebUI>
   <TemplateURL/>
-  <Icon>https://cdn.help.prusa3d.com/wp-content/uploads/PSlogo-1-300x300.jpg</Icon>
+  <Icon>https://raw.githubusercontent.com/helfrichmichael/unraid-templates/main/images/prusaslicer-icon.jpg</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>
