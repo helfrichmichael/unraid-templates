@@ -18,7 +18,7 @@ https://hub.docker.com/r/mikeah/chitubox-novnc</Overview>
   <Category>HomeAutomation: Productivity:</Category>
   <WebUI>http://[IP]:[PORT:8080]</WebUI>
   <TemplateURL/>
-  <Icon>https://media.imgcdn.org/repo/2023/03/chitubox-pro/chitubox-pro-logo.png</Icon>
+  <Icon>https://raw.githubusercontent.com/helfrichmichael/unraid-templates/main/images/chitubox-icon.png</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>
